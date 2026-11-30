@@ -48,7 +48,7 @@ protobuf {
 
     plugins {
         id("grpc") {
-            artifact = "io.grpc:protoc-gen-grpc-java:1.85.1"
+            artifact = "io.grpc:protoc-gen-grpc-java:1.86.0"
         }
     }
 
@@ -64,9 +64,9 @@ protobuf {
 dependencies {
     implementation("com.google.protobuf:protobuf-java:4.36.2")
     implementation("com.google.protobuf:protobuf-java-util:4.36.2")
-    implementation("io.grpc:grpc-protobuf:1.85.1")
-    implementation("io.grpc:grpc-stub:1.85.1")
-    implementation("io.grpc:grpc-netty-shaded:1.85.1")
+    implementation("io.grpc:grpc-protobuf:1.86.0")
+    implementation("io.grpc:grpc-stub:1.86.0")
+    implementation("io.grpc:grpc-netty-shaded:1.86.0")
     implementation("io.netty:netty-tcnative-boringssl-static:2.0.86.Final")
     implementation("org.testcontainers:testcontainers:2.0.5")
     implementation("build.buf:protovalidate:1.3.0")
