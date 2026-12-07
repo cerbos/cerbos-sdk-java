@@ -69,7 +69,7 @@ dependencies {
     implementation("io.grpc:grpc-netty-shaded:1.86.0")
     implementation("io.netty:netty-tcnative-boringssl-static:2.0.86.Final")
     implementation("org.testcontainers:testcontainers:2.0.5")
-    implementation("build.buf:protovalidate:1.3.0")
+    implementation("build.buf:protovalidate:1.3.1")
     implementation("commons-io:commons-io:2.22.0")
     implementation("com.google.code.gson:gson:2.15.0")
     implementation("io.github.resilience4j:resilience4j-circuitbreaker:2.4.0")
